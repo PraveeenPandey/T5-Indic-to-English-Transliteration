@@ -1,0 +1,14 @@
+torch==2.4.1
+transformers==4.44.0
+datasets==2.19.1
+accelerate
+evaluate
+sentencepiece
+ctranslate2
+gradio
+scikit-learn
+pandas==1.5.3
+numpy==1.23.5
+pyarrow==15.0.2
+jiwer
+triton
